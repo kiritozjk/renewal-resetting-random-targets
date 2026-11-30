@@ -7,4 +7,4 @@
 
 [英文论文 PDF](A02_A03_global_resetting_v0.1.pdf) · [科研复现 ZIP](A02_A03_global_resetting_v0.1.zip) · [全局下界证明](proof.md) · [漂移证明](proof_drift.md) · [文件校验](ARTIFACTS.md) · [授权范围](LICENSE.md)
 
-56 项数值检查通过，非形式化数学证明。两份原件的完整远程 SHA-256 校验通过。保留冻结原件历史草稿文字，当前已获公开授权，Zenodo v0.1 已发布：[10.5281/zenodo.24681723](https://doi.org/10.5281/zenodo.24681723)。已核验正式版本 DOI，实际存档页面及压缩包核验待完成。
+56 项数值检查通过，非形式化数学证明。两份原件的完整远程 SHA-256 校验通过。保留冻结原件历史草稿文字，当前已获公开授权，Zenodo v0.1 已发布：[10.5281/zenodo.24681723](https://doi.org/10.5281/zenodo.24681723)。正式版本 DOI、实际存档页面的作者及许可证等元数据和归档文件清单已核验。Zenodo 外层 ZIP 实际字节尚未独立核验。
