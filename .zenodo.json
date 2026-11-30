@@ -1,0 +1,25 @@
+{
+  "title": "Global optimality of renewal resetting for fixed random targets: symmetric kernels, drift and dimensional thresholds",
+  "creators": [
+    {
+      "name": "Zhang, Jingkun",
+      "orcid": "0009-0002-5055-2527",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "<p>A mathematical research note and reproducibility package on fixed random targets and iid renewal resetting. A positive symmetric Green-kernel inequality proves a global lower bound and equality classification, extending the conjugate-target analysis of Evans and Ray (2025). Includes one- and three-dimensional uniqueness and matched Lomax thresholds, an explicit half-Gaussian strict gap, a first-cycle non-iid counterexample, and a complete constant-drift classification for one-sided exponential targets. Does not solve general potentials or non-iid optimization. Not peer reviewed; no global priority certification.</p><p>Jingkun Zhang is the accountable human author. Astra/Codex contributed candidate results and kernel strategies; ChatGPT contributed mathematical rederivation, equality and uniqueness arguments, quantitative bounds, computational verification and writing. Historical frozen artifacts retain pre-authorization wording.</p><p>CC BY 4.0 applies to original scholarly text and figures, MIT to original Python code, only within rights held. Third-party material excluded. See LICENSE.md and LICENSE-MIT.txt.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "0.1",
+  "language": "eng",
+  "keywords": [
+    "stochastic resetting",
+    "first passage",
+    "renewal theory",
+    "Brownian motion",
+    "Green kernel",
+    "drift diffusion",
+    "random targets"
+  ]
+}
